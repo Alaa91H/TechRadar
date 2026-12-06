@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+core/build/
+build-tmp/
+local.properties
+*.iml
+.idea/
+.probe/
+
+# Release signing material must never enter the repository.
+signing/
+*.jks
+*.keystore
+keystore.properties
+key.properties
